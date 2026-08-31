@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🚨 SYSTEM ERROR 420: RADIKALER GEBURTSTAG 🚨</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Comic+Neue:wght@700&display=swap');
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            min-height: 100vh;
+            font-family: 'Comic Neue', 'Comic Sans MS', cursive;
+            background: repeating-conic-gradient(#ff0055 0% 25%, #00ffff 0% 50%, #ffe600 0% 75%, #7700ff 0% 100%) 50% / 60px 60px;
+            overflow-x: hidden;
+            padding: 10px;
+            position: relative;
+            cursor: crosshair;
+        }
+
+        /* Lauftext oben */
+        .marquee-bar {
+            background: #000;
+            color: #05ffa1;
+            font-family: 'Press Start 2P', cursive;
+            font-size: 11px;
+            padding: 10px 0;
+            border: 4px dashed #ff0055;
+            white-space: nowrap;
+            overflow: hidden;
+            box-shadow: 0 0 25px #05ffa1;
+            margin-bottom: 20px;
+            position: sticky;
+            top: 5px;
+            z-index: 1000;
+        }
+
+        .marquee-content {
+            display: inline-block;
+            animation: marquee 22s linear infinite;
+        }
+
+        @keyframes marquee {
+            0% { transform: translateX(100%); }
+            100% { transform: translateX(-100%); }
+        }
+
+        /* Hauptbereich zentriert */
+        .main-wrapper {
+            max-width: 560px;
+            margin: 40px auto 80px auto;
+            position: relative;
+            z-index: 100;
+        }
+
+        .retro-window {
+            background: #fff8bc;
+            border: 8px outset #ff00ea;
+            box-shadow: 14px 14px 0px #000, 0 0 45px #05ffa1;
+            padding: 18px;
+            text-align: center;
+            position: relative;
+            animation: wobble 3s ease-in-out infinite;
+        }
+
+        @keyframes wobble {
+            0%, 100% { transform: rotate(-0.5deg); }
+            50% { transform: rotate(0.6deg) scale(1.01); }
+        }
+
+        .window-header {
+            background: linear-gradient(90deg, #ff0055, #7700ff, #00ffff);
+            color: white;
+            padding: 5px 8px;
+            font-family: 'Press Start 2P', cursive;
+            font-size: 8px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border: 2px solid black;
+            margin-bottom: 8px;
+        }
+
+        .close-btn {
+            background: #ff0000;
+            color: white;
+            border: 2px solid white;
+            font-weight: bold;
+            padding: 1px 6px;
+            cursor: pointer;
+            font-family: monospace;
+            font-size: 12px;
+        }
+
+        .close-btn:hover {
+            background: #000;
+        }
+
+        h1 {
+            font-size: 22px;
+            color: #ff0055;
+            text-shadow: 3px 3px 0 #fff, 5px 5px 0 #00ffff;
+            margin: 10px 0;
+            animation: blink 0.5s infinite alternate;
+        }
+
+        @keyframes blink {
+            0% { opacity: 1; transform: scale(1); }
+            100% { opacity: 0.85; transform: scale(1.02); color: #7700ff; }
+        }
+
+        .media-box {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            background: #000;
+            border: 5px dotted #ff00ea;
+            box-shadow: inset 0 0 25px #05ffa1;
+            border-radius: 8px;
+            overflow: hidden;
+            margin: 12px 0;
+        }
+
+        .media-box video, .media-box iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+            object-fit: cover;
+        }
+
+        .cta-button {
+            background: #00ff66;
+            color: #000;
+            font-family: 'Press Start 2P', cursive;
+            font-size: 10px;
+            padding: 12px 14px;
+            border: 4px dashed #000;
+            cursor: pointer;
+            display: inline-block;
+            margin: 8px 2px;
+            box-shadow: 5px 5px 0 #ff0055;
+            line-height: 1.4;
+        }
+
+        .cta-button:hover {
+            transform: scale(1.04);
+            background: #ffff00;
+        }
+
+        /* Popups - Über die Breite gestreut & leicht überlappend */
+        .fake-popup {
+            position: absolute;
+            background: #fff;
+            border: 3px solid #000;
+            box-shadow: 6px 6px 0px rgba(0,0,0,0.85);
+            padding: 8px;
+            z-index: 40;
+            width: 215px;
+            font-size: 11px;
+            line-height: 1.25;
+            animation: pop-bounce 2.5s ease-in-out infinite alternate;
+        }
+
+        @keyframes pop-bounce {
+            0% { transform: translateY(0px) rotate(-1deg); }
+            100% { transform: translateY(-6px) rotate(1.5deg); }
+        }
+
+        /* Partikel */
+        .sparkle-elem {
+            position: fixed;
+            pointer-events: none;
+            font-size: 24px;
+            animation: fall linear infinite;
+            z-index: 5;
+        }
+
+        @keyframes fall {
+            0% { transform: translateY(-50px) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(105vh) rotate(360deg); opacity: 0.2; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="marquee-bar">
+    <div class="marquee-content">
+        🚨 ACHTUNG: FINANZAMT DURCHSUCHT GERADE DIESEN QR-CODE 🚨 +++ 380 KM/H IN DER 30ER ZONE GEMESSEN +++ TAUSCHE 5 PUNKTE IN FLENSBURG GEGEN 1 DÖNER +++ 400 METER KUPFERKABEL OHNE RECHNUNG ABZUGEBEN +++ INTERPOL FAHNDET NACH DIESEM T-SHIRT +++ BIETE TÜV-PLAKETTE AUS DEM 3D-DRUCKER +++ GELDWÄSCHE-SEMINAR HEUTE 50% RABATT +++ PANZERFAUST FREI AB 14 JAHREN (SOLANGE VORRAT REICHT) +++ HAFTBEFEHL WEGEN ÜBERMÄSSIGER GEBURTSTAGS-STIMMUNG ERGANGEN +++ SCHUTZGELD-ZAHLUNG JETZT PER PAYPAL FREUNDE & FAMILIE MÖGLICH +++ 🚨
+    </div>
+</div>
+
+<!-- ================= POPUPS ÜBER DIE BREITE (LINKS, MITTIG-FLANKIEREND, RECHTS) ================= -->
+
+<!-- FLANKE GANZ LINKS (0% - 10%) -->
+<div class="fake-popup" id="pop1" style="top: 70px; left: 1%; background: #ffe4e1; border-color: #d90429; z-index: 41;">
+    <div class="window-header"><span>KBA_HACK.EXE</span><span class="close-btn" onclick="closeAndMultiply('pop1')">X</span></div>
+    <p style="font-weight: bold; color: #d90429;">🏎️ PUNKTE-BÖRSE</p>
+    <p>Zu viele Punkte? Wir übertragen deine 5 Punkte auf eine 89-jährige Oma im Schwarzwald!</p>
+    <button class="cta-button" style="font-size: 7px; padding: 4px;" onclick="alert('Oma hat den Bescheid unterschrieben.')">PUNKTE WEGZAUBERN</button>
+</div>
+
+<div class="fake-popup" id="pop3" style="top: 220px; left: 2%; background: #fff3b0; border-color: #e36414; z-index: 42;">
+    <div class="window-header"><span>BAUSTELLE_NIGHT</span><span class="close-btn" onclick="closeAndMultiply('pop3')">X</span></div>
+    <p style="font-weight: bold; color: #e36414;">🔥 HEISSE WARE / HEHLEREI</p>
+    <p>Biete 3 Tonnen frisch abgetrenntes Kupferkabel. Nur Barzahlung um 03:30 Uhr.</p>
+    <button class="cta-button" style="font-size: 7px; padding: 4px;" onclick="alert('Ware liegt im Kofferraum.')">KUPFER KAUFEN</button>
+</div>
+
+<div class="fake-popup" id="pop5" style="top: 370px; left: 1%; background: #ffccd5; border-color: #c9184a; z-index: 43;">
+    <div class="window-header"><span>DARKNET_LITE</span><span class="close-btn" onclick="closeAndMultiply('pop5')">X</span></div>
+    <p style="font-weight: bold; color: #c9184a;">📦 BACKPULVER-KARTELL</p>
+    <p>500g reinstes weißes Pulver (Dr. Oetker) direkt aus Kolumbien importiert.</p>
+    <button class="cta-button" style="font-size: 7px; padding: 4px;" onclick="alert('SEK stürmt Wohnzimmer.')">WARE BESTELLEN</button>
+</div>
+
+<div class="fake-popup" id="pop7" style="top: 520px; left: 2%; background: #e0fbfc; border-color: #3d5a80; z-index: 44;">
+    <div class="window-header"><span>WASCHGANG_60C</span><span class="close-btn" onclick="closeAndMultiply('pop7')">X</span></div>
+    <p style="font-weight: bold; color: #3d5a80;">🧼 GELDWÄSCHE WASCHSALON</p>
+    <p>Bargeld schmutzig? Unser 60°C Gang macht daraus reine Spendenquittungen!</p>
+    <button class="cta-button" style="font-size: 7px; padding: 4px;" onclick="alert('Schwarzgeld duftet nach Lavendel.')">GELD SCHLEUDERN</button>
+</div>
+
+<div class="fake-popup" id="pop9" style="top: 670px; left: 1%; background: #d0f4de; border-color: #57cc99; z-index: 45;">
+    <div class="window-header"><span>SNITCH_9000</span><span class="close-btn" onclick="closeAndMultiply('pop9')">X</span></div>
+    <p style="font-weight: bold; color: #57cc99;">🐀 KRONZEUGEN-PROGRAMM</p>
+    <p>Verrate deine Freunde und erhalte eine neue Identität als Alpaka-Züchter in Peru!</p>
+    <button class="cta-button" style="font-size: 7px; padding: 4px;" onclick="alert('Du heißt jetzt Pedro.')">FREUNDE VERRATEN</button>
+</div>
+
+<div class="fake-popup" id="pop11" style="top: 820px; left: 2%; background: #e2ece9; border-color: #6c584c; z-index: 46;">
+    <div class="window-header"><span>MOONSHINE_PRO</span><span class="close-btn" onclick="closeAndMultiply('pop11')">X</span></div>
+    <p style="font-weight: bold; color: #6c584c;">🍶 TURBO-SCHNAPS (98%)</p>
+    <p>Aus alten Autobatterien destilliert. Erblindungs-Chance bei entspannten 14%!</p>
+    <button class="cta-button" style="font-size: 7px; padding: 4px;" onclick="alert('Sehstärke um 40% gesunken.')">SCHLUCK PROBIEREN</button>
+</div>
+
+<!-- HALB-LINKS / INNEN-LINKS (11% - 24%) -->
+<div class="fake-popup" id="pop13" style="top: 100px; left: 14%; background: #fefae0; border-color: #dda15e; z-index: 50;">
+    <div class="window-header"><span>DR_DOWNLOAD</span><span class="close-btn" onclick="closeAndMultiply('pop13')">X</span></div>
+    <p style="font-weight: bold; color: #bc6c25;">🎓 DR. MED. DENT. TITEL</p>
+    <p>In 30 Sekunden herunterladen! Keine Uni, keine Prüfung – nur 10€ Paysafecard.</p>
+    <button class="cta-button" style="font-size: 7px; padding: 4px;" onclick="alert('Herzlichen Glückwunsch, Herr Doktor!')">TITEL DRUCKEN</button>
+</div>
+
+<div class="fake-popup" id="pop15" style="top: 250px; left: 12%; background: #ccd5ae; border-color: #606c38; z-index: 51;">
+    <div class="window-header"><span>TANK_SHOP</span><span class="close-btn" onclick="closeAndMultiply('pop15')">X</span></div>
+    <p style="font-weight: bold; color: #283618;">🪖 T-72 KAMPFPANZER</p>
+    <p>Gebraucht. Löst jedes Parkplatzproblem in der Innenstadt dauerhaft.</p>
+    <button class="cta-button" style="font-size: 7px; padding: 4px;" onclick="alert('Panzer steht in zweiter Reihe.')">PANZER PARKEN</button>
+</div>
+
+<div class="fake-popup" id="pop17" style="top: 400px; left: 15%; background: #e0aaff; border-color: #7b2cbf; z-index: 52;">
+    <div class="window-header"><span>CORRUPT_HELPER</span><span class="close-btn" onclick="closeAndMultiply('pop17')">X</span></div>
+    <p style="font-weight: bold; color: #3c096c;">⚖️ RICHTER BESTECHEN</p>
+    <p>Schiebe dem Amtsrichter einfach eine Packung Toffifee und 20€ rüber!</p>
+    <button class="cta-button" style="font-size: 7px; padding: 4px;" onclick="alert('Verfahren eingestellt.')">RICHTER SCHMIEREN</button>
+</div>
+
+<div class="fake-popup" id="pop19" style="top: 550px; left: 13%; background: #ffccd5; border-color: #800f2f; z-index: 53;">
+    <div class="window-header"><span>WRONG_WAY</span><span class="close-btn" onclick="closeAndMultiply('pop19')">X</span></div>
+    <p style="font-weight: bold; color: #590d22;">🏎️ GEISTERFAHRER-CLUB</p>
+    <p>Bist du der Geisterfahrer – oder fahren alle anderen in die falsche Richtung?</p>
+    <button class="cta-button" style="font-size: 7px; padding: 4px;" onclick="alert('Gegenspur besetzt.')">GEGENSPUR WÄHLEN</button>
+</div>
+
+<div class="fake-popup" id="pop21" style="top: 700px; left: 14%; background: #edf2f4; border-color: #2b2d42; z-index: 54;">
+    <div class="window-header"><span>CLEAN_CRIME</span><span class="close-btn" onclick="closeAndMultiply('pop21')">X</span></div>
+    <p style="font-weight: bold; color: #d90429;">🧪 SPUREN VERNICHTEN</p>
+    <p>Tatort voller Abdrücke? Übergieße alles mit 5 Litern Febreze und Essig!</p>
+    <button class="cta-button" style="font-size: 7px; padding: 4px;" onclick="alert('Riecht nur noch nach Frühling.')">SPUREN LÖSCHEN</button>
+</div>
+
+<div class="fake-popup" id="pop23" style="top: 850px; left: 12%; background: #faedcd; border-color: #d4a373; z-index: 55;">
+    <div class="window-header"><span>ENKEL_CALL</span><span class="close-btn" onclick="closeAndMultiply('pop23')">X</span></div>
+    <p style="font-weight: bold; color: #99582a;">👵 ENKELTRICK 2.0</p>
+    <p>"Oma, ich sitze in Bogota im Knast und brauche 20.000€ in Roblox-Gutscheinen!"</p>
+    <button class="cta-button" style="font-size: 7px; padding: 4px;" onclick="alert('Oma hat Roblox-Coins gesendet.')">GUTHABEN SENDEN</button>
+</div>
+
+<!-- OBERE/UNTERE MITTE (25% - 70%) -->
+<div class="fake-popup" id="pop25" style="top: 60px; left: 28%; background: #ffe5d9; border-color: #d94e34; z-index: 60;">
+    <div class="window-header"><span>TIGER_GUARD</span><span class="close-btn" onclick="closeAndMultiply('pop25')">X</span></div>
+    <p style="font-weight: bold; color: #9c27b0;">🐅 SIBIRISCHER TIGER</p>
+    <p>Als Wachhund abzugeben. Frisst Einbrecher, Zeugen und das Finanzamt.</p>
+    <button class="cta-button" style="font-size: 7px; padding: 4px;" onclick="alert('Tiger frisst den Bußgeldbescheid.')">TIGER STREICHELN</button>
+</div>
+
+<div class="fake-popup" id="pop27" style="top: 60px; right: 28%; background: #fff1e6; border-color: #f77f00; z-index: 61;">
+    <div class="window-header"><span>GOLD_TOBLERONE</span><span class="close-btn" onclick="closeAndMultiply('pop27')">X</span></div>
+    <p style="font-weight: bold; color: #d62828;">🍫 GOLD-SCHMUGGEL</p>
+    <p>Goldbarren mit Schokolade überziehen und beim Zoll als Toffifee deklarieren!</p>
+    <button class="cta-button" style="font-size: 7px; padding: 4px;" onclick="alert('Zöllner hat den Barren gegessen.')">GOLD NASCHEN</button>
+</div>
+
+<div class="fake-popup" id="pop29" style="top: 730px; left: 28%; background: #e0fbfc; border-color: #293241; z-index: 101;">
+    <div class="window-header"><span>TRUNK_AIRBNB</span><span class="close-btn" onclick="closeAndMultiply('pop29')">X</span></div>
+    <p style="font-weight: bold; color: #ee6c4d;">🧳 KOFFERRAUM AIRBNB</p>
+    <p>1,5 m³ im Kofferraum zu vermieten. Schallisoliert, inkl. Klebeband und Seil.</p>
+    <button class="cta-button" style="font-size: 7px; padding: 4px;" onclick="alert('Kofferraum gebucht.')">BUCHEN</button>
+</div>
+
+<div class="fake-popup" id="pop31" style="top: 730px; right: 28%; background: #ffb703; border-color: #fb8500; z-index: 101;">
+    <div class="window-header"><span>GREEN_WAVE</span><span class="close-btn" onclick="closeAndMultiply('pop31')">X</span></div>
+    <p style="font-weight: bold; color: #023047;">🚦 AMPELN HACKEN</p>
+    <p>Schalte jede Ampel auf Grün! Kriminelle mit Termindruck kennen kein Rot.</p>
+    <button class="cta-button" style="font-size: 7px; padding: 4px;" onclick="alert('Grüne Welle aktiv.')">AMPELN AUF GRÜN</button>
+</div>
+
+<div class="fake-popup" id="pop33" style="top: 850px; left: 32%; background: #d8f3dc; border-color: #40916c; z-index: 102;">
+    <div class="window-header"><span>HEIST_101</span><span class="close-btn" onclick="closeAndMultiply('pop33')">X</span></div>
+    <p style="font-weight: bold; color: #1b4332;">💰 BANK-COUP ANLEITUNG</p>
+    <p>1. Strumpfhose über Kopf. 2. 'Hände hoch' rufen. 3. Schneller rennen als Polizei.</p>
+    <button class="cta-button" style="font-size: 7px; padding: 4px;" onclick="alert('Tutorial heruntergeladen.')">ANLEITUNG</button>
+</div>
+
+<div class="fake-popup" id="pop35" style="top: 850px; right: 32%; background: #ffccd5; border-color: #ff4d6d; z-index: 102;">
+    <div class="window-header"><span>UFO_INSURE</span><span class="close-btn" onclick="closeAndMultiply('pop35')">X</span></div>
+    <p style="font-weight: bold; color: #590d22;">🛸 ALIEN-ENTFÜHRUNG</p>
+    <p>Schutz vor Entführung durch Aliens. Deckt auch Laserschäden am Autolack ab!</p>
+    <button class="cta-button" style="font-size: 7px; padding: 4px;" onclick="alert('Aluhut aktiviert.')">ALUHUT AUFSETZEN</button>
+</div>
+
+<!-- HALB-RECHTS / INNEN-RECHTS (75% - 87%) -->
+<div class="fake-popup" id="pop14" style="top: 100px; right: 14%; background: #e9d8a6; border-color: #94d2bd; z-index: 50;">
+    <div class="window-header"><span>CD_PLATE</span><span class="close-btn" onclick="closeAndMultiply('pop14')">X</span></div>
+    <p style="font-weight: bold; color: #0a9396;">🚘 DIPLOMATEN-STATUS</p>
+    <p>Schreibe 'CD' mit Edding aufs Schild: Sofort immun gegen jede StVO!</p>
+    <button class="cta-button" style="font-size: 7px; padding: 4px;" onclick="alert('Falschparken erlaubt.')">EDDING ZÜCKEN</button>
+</div>
+
+<div class="fake-popup" id="pop16" style="top: 250px; right: 12%; background: #f3c68f; border-color: #ee9b00; z-index: 51;">
+    <div class="window-header"><span>KOMM_IN_DIE_GRUPPE</span><span class="close-btn" onclick="closeAndMultiply('pop16')">X</span></div>
+    <p style="font-weight: bold; color: #ae2012;">📈 PORSCHE CAYMAN S?</p>
+    <p>Verkaufe 10 Freunden diesen magischen Entsafter und werde Millionär!</p>
+    <button class="cta-button" style="font-size: 7px; padding: 4px;" onclick="alert('Du bist in der Gruppe!')">IN DIE GRUPPE</button>
+</div>
+
+<div class="fake-popup" id="pop18" style="top: 400px; right: 15%; background: #d8f3dc; border-color: #1b4332; z-index: 52;">
+    <div class="window-header"><span>PRINT_MONEY</span><span class="close-btn" onclick="closeAndMultiply('pop18')">X</span></div>
+    <p style="font-weight: bold; color: #2d6a4f;">💶 500€ SCHEINE DRUCKEN</p>
+    <p>Drucke deine Scheine selbst auf hochwertigem 2-lagigem Toilettenpapier!</p>
+    <button class="cta-button" style="font-size: 7px; padding: 4px;" onclick="alert('50.000€ Blüten gedruckt.')">BLÜTEN DRUCKEN</button>
+</div>
+
+<div class="fake-popup" id="pop20" style="top: 550px; right: 13%; background: #ffddd2; border-color: #e29578; z-index: 53;">
+    <div class="window-header"><span>KIDNEY_SWAP</span><span class="close-btn" onclick="closeAndMultiply('pop20')">X</span></div>
+    <p style="font-weight: bold; color: #83c5be;">🫀 NIEREN-EXCHANGE</p>
+    <p>Tausche deine linke Niere gegen 3 Monate Netflix und 1 Döner!</p>
+    <button class="cta-button" style="font-size: 7px; padding: 4px;" onclick="alert('Kühltruhe steht bereit.')">NIERE SPENDEN</button>
+</div>
+
+<div class="fake-popup" id="pop22" style="top: 700px; right: 14%; background: #d6ccc2; border-color: #4a4e69; z-index: 54;">
+    <div class="window-header"><span>MAFIA_DEAL</span><span class="close-btn" onclick="closeAndMultiply('pop22')">X</span></div>
+    <p style="font-weight: bold; color: #22223b;">👞 BETONSCHUHE DEAL</p>
+    <p>Stylisch, wasserfest und garantiert absinkend für den Donau-Tauchgang.</p>
+    <button class="cta-button" style="font-size: 7px; padding: 4px;" onclick="alert('Schuhe werden gegossen.')">ANPROBIEREN</button>
+</div>
+
+<div class="fake-popup" id="pop24" style="top: 850px; right: 12%; background: #e9ecef; border-color: #495057; z-index: 55;">
+    <div class="window-header"><span>SMOKE_ESCAPE</span><span class="close-btn" onclick="closeAndMultiply('pop24')">X</span></div>
+    <p style="font-weight: bold; color: #212529;">🚊 TICKET-KONTROLLE?</p>
+    <p>Lenke den Kontrolleur mit einer praktischen Hand-Rauchbombe ab!</p>
+    <button class="cta-button" style="font-size: 7px; padding: 4px;" onclick="alert('Rauch gezündet!')">RAUCHBOMBE</button>
+</div>
+
+<!-- FLANKE GANZ RECHTS (88% - 100%) -->
+<div class="fake-popup" id="pop2" style="top: 70px; right: 1%; background: #d8f3dc; border-color: #2d6a4f; z-index: 41;">
+    <div class="window-header"><span>OFFSHORE_V4</span><span class="close-btn" onclick="closeAndMultiply('pop2')">X</span></div>
+    <p style="font-weight: bold; color: #2d6a4f;">💼 FINANZAMT AUSTRICKSEN</p>
+    <p>Melde dieses Shirt als gemeinnützige Briefkastenfirma auf den Cayman Islands an!</p>
+    <button class="cta-button" style="font-size: 7px; padding: 4px;" onclick="alert('Steueroase registriert.')">0% STEUERN</button>
+</div>
+
+<div class="fake-popup" id="pop4" style="top: 220px; right: 2%; background: #e0aaff; border-color: #5a189a; z-index: 42;">
+    <div class="window-header"><span>RADAR_DODGE</span><span class="close-btn" onclick="closeAndMultiply('pop4')">X</span></div>
+    <p style="font-weight: bold; color: #5a189a;">⚡ 320 KM/H VOR DER SCHULE?</p>
+    <p>Ausrede: <i>"Herr Wachtmeister, ich fahre nicht zu schnell – Sie messen mit zu viel Neid!"</i></p>
+    <button class="cta-button" style="font-size: 7px; padding: 4px;" onclick="alert('Polizist weint leise.')">AUSREDE DRUCKEN</button>
+</div>
+
+<div class="fake-popup" id="pop6" style="top: 370px; right: 1%; background: #cbf3f0; border-color: #2ec4b6; z-index: 43;">
+    <div class="window-header"><span>ALIBI_PRO</span><span class="close-btn" onclick="closeAndMultiply('pop6')">X</span></div>
+    <p style="font-weight: bold; color: #2ec4b6;">🕵️ WO WARST DU GESTERN?</p>
+    <p>Wir bestätigen der Polizei schriftlich, dass du Tauben im Park gestreichelt hast!</p>
+    <button class="cta-button" style="font-size: 7px; padding: 4px;" onclick="alert('Alibi beglaubigt.')">ALIBI KAUFEN (5€)</button>
+</div>
+
+<div class="fake-popup" id="pop8" style="top: 520px; right: 2%; background: #ffbe0b; border-color: #fb5607; z-index: 44;">
+    <div class="window-header"><span>TUEV_FAKE.BAT</span><span class="close-btn" onclick="closeAndMultiply('pop8')">X</span></div>
+    <p style="font-weight: bold; color: #fb5607;">🛠️ TÜV-PLAKETTE 2038</p>
+    <p>Keine Bremsen? Unsere handgemalten Plaketten kleben auf jedem Schrott!</p>
+    <button class="cta-button" style="font-size: 7px; padding: 4px;" onclick="alert('TÜV bis 2038!')">PLAKETTE AUFKLEBEN</button>
+</div>
+
+<div class="fake-popup" id="pop10" style="top: 670px; right: 1%; background: #fde2e4; border-color: #ff4d6d; z-index: 45;">
+    <div class="window-header"><span>PROTECT_INC</span><span class="close-btn" onclick="closeAndMultiply('pop10')">X</span></div>
+    <p style="font-weight: bold; color: #ff4d6d;">🕶️ SCHUTZGELD-ABO</p>
+    <p>Schönes T-Shirt! Wäre schade, wenn ihm was passiert... Nur 50€/Woche!</p>
+    <button class="cta-button" style="font-size: 7px; padding: 4px;" onclick="alert('Schutzgeld gebucht.')">50€ ABDRÜCKEN</button>
+</div>
+
+<div class="fake-popup" id="pop12" style="top: 820px; right: 2%; background: #caf0f8; border-color: #0077b6; z-index: 46;">
+    <div class="window-header"><span>WISH_POLICE</span><span class="close-btn" onclick="closeAndMultiply('pop12')">X</span></div>
+    <p style="font-weight: bold; color: #0077b6;">🚨 MAGNET-BLAULICHT</p>
+    <p>Stau ist nur ein soziales Konstrukt für Leute ohne Selbstvertrauen!</p>
+    <button class="cta-button" style="font-size: 7px; padding: 4px;" onclick="alert('Rettungsgasse ist dein.')">BLAULICHT AN</button>
+</div>
+
+<!-- EXTRA CHAOS POPUPS (26, 28, 30, 32, 34, 36) -->
+<div class="fake-popup" id="pop26" style="top: 960px; left: 4%; background: #d8bbff; border-color: #3c096c; z-index: 65;">
+    <div class="window-header"><span>MPU_BYPASS</span><span class="close-btn" onclick="closeAndMultiply('pop26')">X</span></div>
+    <p style="font-weight: bold; color: #240046;">🧠 IDIOTENTEST UMGEHEN</p>
+    <p>Kaufe dir einfach den Führerschein Klasse T (Tiefflieger) aus Kasachstan!</p>
+    <button class="cta-button" style="font-size: 7px; padding: 4px;" onclick="alert('Führerschein unterwegs.')">KAUFEN</button>
+</div>
+
+<div class="fake-popup" id="pop28" style="top: 960px; right: 4%; background: #c8b6ff; border-color: #7209b7; z-index: 65;">
+    <div class="window-header"><span>SPOILER_MAX</span><span class="close-btn" onclick="closeAndMultiply('pop28')">X</span></div>
+    <p style="font-weight: bold; color: #480ca8;">🏎️ 3-METER HECKSPOILER</p>
+    <p>Flügel breiter als die Fahrbahn? Fußgänger lässig mitnehmen!</p>
+    <button class="cta-button" style="font-size: 7px; padding: 4px;" onclick="alert('Abtrieb +800%.')">MONTIEREN</button>
+</div>
+
+<div class="fake-popup" id="pop30" style="top: 960px; left: 24%; background: #b7efc5; border-color: #10451d; z-index: 66;">
+    <div class="window-header"><span>NUKE_SHOP</span><span class="close-btn" onclick="closeAndMultiply('pop30')">X</span></div>
+    <p style="font-weight: bold; color: #155d27;">☢️ 10 KG PLUTONIUM</p>
+    <p>Frisch angereichert. Ideal für Eigenbedarf, Tuning oder Mikrowelle!</p>
+    <button class="cta-button" style="font-size: 7px; padding: 4px;" onclick="alert('Reaktor läuft!')">KAUFEN</button>
+</div>
+
+<div class="fake-popup" id="pop32" style="top: 960px; right: 24%; background: #ffcbf2; border-color: #f72585; z-index: 66;">
+    <div class="window-header"><span>ESCAPE_LEASE</span><span class="close-btn" onclick="closeAndMultiply('pop32')">X</span></div>
+    <p style="font-weight: bold; color: #b5179e;">🚓 FLUCHTWAGEN LEASING</p>
+    <p>Mit Rammbock und getönten Scheiben. Rückgabe nach dem Coup.</p>
+    <button class="cta-button" style="font-size: 7px; padding: 4px;" onclick="alert('Motor läuft.')">LEASEN</button>
+</div>
+
+<div class="fake-popup" id="pop34" style="top: 1080px; left: 15%; background: #d0f4de; border-color: #2ec4b6; z-index: 67;">
+    <div class="window-header"><span>ATLANTIS_ID</span><span class="close-btn" onclick="closeAndMultiply('pop34')">X</span></div>
+    <p style="font-weight: bold; color: #011627;">🪪 REPUBLIK ATLANTIS ID</p>
+    <p>Ausweis abgelaufen? Drucke den Personalausweis von Atlantis!</p>
+    <button class="cta-button" style="font-size: 7px; padding: 4px;" onclick="alert('Bürgerschaft verliehen.')">DRUCKEN</button>
+</div>
+
+<div class="fake-popup" id="pop36" style="top: 1080px; right: 15%; background: #fff3b0; border-color: #e36414; z-index: 67;">
+    <div class="window-header"><span>GARTEN_COUP</span><span class="close-btn" onclick="closeAndMultiply('pop36')">X</span></div>
+    <p style="font-weight: bold; color: #9a031e;">🌻 STEUERFREIER GARTEN</p>
+    <p>Erkläre die Parzelle zur Enklave und verweigere dem Amt die Einreise!</p>
+    <button class="cta-button" style="font-size: 7px; padding: 4px;" onclick="alert('Grenzzaun steht.')">STARTEN</button>
+</div>
+
+<!-- ================= HAUPTFENSTER ================= -->
+<div class="main-wrapper">
+    <div class="retro-window">
+        <div class="window-header">
+            <span>✨ GEBURTSTAGSGESCHENK_2026.EXE ✨</span>
+            <span class="close-btn" onclick="alert('ERROR: DAS GESCHENK KANN NICHT GELÖSCHT WERDEN!')">X</span>
+        </div>
+
+        <div style="font-size: 10px; font-family: 'Press Start 2P', cursive; color: #ff0055; margin-bottom: 6px;">
+            ⭐⭐⭐ VOM ZOLL BESCHLAGNAHMT ⭐⭐⭐
+        </div>
+
+        <h1>🎉 NACHRICHT DES TAGES 🎉</h1>
+
+        <div class="media-box">
+            <video controls autoplay loop playsinline muted>
+                <source src="video.mp4" type="video/mp4">
+                Dein Browser unterstützt dieses Video nicht.
+            </video>
+        </div>
+
+        <p style="font-size: 15px; font-weight: bold; color: #111; margin-bottom: 12px;">
+            ... und alles, was du bekommen hast, ist dieses T-Shirt! 👕💨
+        </p>
+
+        <button class="cta-button" onclick="triggerAbsurdity()">
+            🏎️ MIT 4,2 PROMILLE & BLAULICHT-ATTAPPE DURCH DIE POLIZEIKONTROLLE BRETTERN
+        </button>
+    </div>
+</div>
+
+<script>
+    const emojis = ['🏎️', '💸', '🚨', '⚡', '💊', '💼', '🚓', '🔥', '✨', '📦', '⚠️', '🪖', '☢️', '🚊', '🛸'];
+    function createTrash() {
+        const el = document.createElement('div');
+        el.classList.add('sparkle-elem');
+        el.innerText = emojis[Math.floor(Math.random() * emojis.length)];
+        el.style.left = Math.random() * 92 + 'vw';
+        el.style.animationDuration = (Math.random() * 2 + 1.5) + 's';
+        document.body.appendChild(el);
+        setTimeout(() => el.remove(), 3500);
+    }
+    setInterval(createTrash, 180);
+
+    function closeAndMultiply(id) {
+        document.getElementById(id).style.display = 'none';
+        setTimeout(() => {
+            alert("⚠️ WARNUNG: Durch das Schließen wurden 2 zusätzliche Punkte in Flensburg gutgeschrieben!");
+        }, 200);
+    }
+
+    function triggerAbsurdity() {
+        alert("🚨 VOLLGAS: 380 km/h im Gegenverkehr erreicht! Blaulicht blinkt, Zollbeamte hängen am Spoiler fest!");
+        for(let i = 0; i < 40; i++) {
+            setTimeout(createTrash, i * 30);
+        }
+    }
+</script>
+</body>
+</html>
